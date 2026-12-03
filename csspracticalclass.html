@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Solutions</title>
+    <style>
+        /* General page setup to look neat */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+        }
+        
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px black(0,0,0,0.1);
+        }
+
+        h2 {
+            border-bottom: 2px solid white;
+            padding-bottom: 10px;
+        }
+
+        /* ==========================================
+           QUESTION 1: Profile Dashboard
+           ================================---------- */
+        .profile-container {
+            width: 80%;
+            min-height: 80vh;
+            margin: 0 auto;
+            background-color:white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid white;
+        }
+
+        .profile-card {
+            width: 25rem;
+            background: rgb(17, 202, 85);
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px black(0,0,0,0.1);
+        }
+
+        .profile-card img {
+            width: 30%;
+            border-radius: 50%;
+        }
+
+        .profile-card h3 {
+            font-size: 2rem;
+            margin: 10px 0;
+        }
+
+        .profile-card p {
+            font-size: 1rem;
+            color: purple;
+            margin-bottom: 15px;
+        }
+
+        .profile-card button {
+            padding: 0.8em 1.5em;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .profile-card button:hover {
+            background-color: skyblue;
+        }
+
+
+        /* ==========================================
+           QUESTION 2: Flexbox Layout
+           ================================---------- */
+        .flex-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .flex-header {
+            background-color:orange;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .flex-middle {
+            display: flex;
+            gap: 10px;
+        }
+
+        .flex-sidebar {
+            background-color:lightpink;
+            width: 25%;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .flex-content-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            flex: 1;
+        }
+
+        .flex-content-1 {
+            background-color:lightseagreen;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .flex-content-2 {
+            background-color:rgb(196, 21, 59);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .flex-footer {
+            background-color: violet;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+
+        /* ==========================================
+           QUESTION 3: CSS Grid Layout
+           ================================---------- */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 2fr 2fr;
+            gap: 10px;
+        }
+
+        .grid-header {
+            grid-column: 1 / span 3;
+            background-color: gray;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .grid-sidebar {
+            grid-column: 1 / 2;
+            grid-row: 2 / 4;
+            background-color: palevioletred;
+            padding: 5px 20px;
+            text-align: center;
+        }
+
+        .grid-main {
+            grid-column: 2 / span 2;
+            background-color:goldenrod;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .grid-box1 {
+            background-color: red;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .grid-box2 {
+            background-color: darkorange;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .grid-box3 {
+            background-color:beige;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .grid-footer {
+            grid-column: 1 / span 3;
+            background-color:aquamarine;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body bgcolor="aqua">
+
+    <!-- QUESTION 1 -->
+    <section>
+        <h2>1. Profile Dashboard</h2>
+        <div class="profile-container">
+            <div class="profile-card" >
+                <!-- Using a placeholder image link for testing -->
+                <img src="https://tse3.mm.bing.net/th/id/OIP.rejMq3NUrs215WCMuGYO3gHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Profile Image">
+                <h3>John Doe</h3>
+                <p>Web Developer & Designer passionate about creating clean layouts.</p>
+                <button>Connect</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUESTION 2 -->
+    <section>
+        <h2>2. Flexbox Layout</h2>
+        <div class="flex-layout">
+            <div class="flex-header">Header</div>
+            <div class="flex-middle">
+                <div class="flex-sidebar">Sidebar</div>
+                <div class="flex-content-group">
+                    <div class="flex-content-1">Content 1</div>
+                    <div class="flex-content-2">Content 2</div>
+                </div>
+            </div>
+            <div class="flex-footer">Footer</div>
+        </div>
+    </section>
+
+    <!-- QUESTION 3 -->
+    <section>
+        <h2>3. CSS Grid Layout</h2>
+        <div class="grid-layout">
+            <div class="grid-header">Header</div>
+            <div class="grid-sidebar">Sidebar</div>
+            <div class="grid-main">Main Content</div>
+            <div class="grid-box1">Box 1</div>
+            <div class="grid-box2">Box 2</div>
+            <div class="grid-box3">Box 3</div>
+            <div class="grid-footer">Footer</div>
+        </div>
+    </section>
+
+</body>
+</html>
